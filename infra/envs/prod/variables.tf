@@ -33,6 +33,15 @@ variable "container_image_tag" {
   default = "bootstrap"
 }
 
+# Built from docker/Dockerfile.lambda (Lambda Web Adapter), pushed to the same
+# ECR repo as the ECS image under a distinct tag — not var.container_image_tag,
+# since that's a different Dockerfile/build entirely, not just a new version
+# of the same one.
+variable "lambda_image_tag" {
+  type    = string
+  default = "lambda-bootstrap"
+}
+
 variable "github_repo" {
   description = "GitHub repo allowed to assume the deploy role, as org/repo"
   type        = string
