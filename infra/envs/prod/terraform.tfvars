@@ -9,4 +9,7 @@ domain_name = "vantageridgetech.com"
 github_repo   = "vantageridgetech/website"
 desired_count = 1
 
-container_image_tag = "e4923fe"
+container_image_tag = "824332a"
+
+# Live Lambda image (bump this when deploying a new image)
+lambda_image_tag = "lambda-20261223"
